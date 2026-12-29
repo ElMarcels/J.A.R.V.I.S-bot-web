@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
+import jarvisLogo from "../jarvislogo.png";
 import {
   Activity,
   ArrowDown,
@@ -164,12 +166,7 @@ function Reveal({
 function Brand({ compact = false }: { compact?: boolean }) {
   return (
     <a className={`brand${compact ? " brand-compact" : ""}`} href="#home" aria-label="JARVIS home">
-      <span className="brand-mark" aria-hidden="true">
-        <span />
-        <span />
-        <span />
-        <span />
-      </span>
+      <Image className="brand-logo" src={jarvisLogo} alt="" />
       <span className="brand-wordmark">
         <span className="brand-name">J.A.R.V.I.S.</span>
         {!compact && <span className="brand-descriptor">INTELLIGENCE, UNIFIED</span>}
